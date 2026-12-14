@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage
+    SchemaVersion="1.0"
+    AutodeskProduct="Navisworks"
+    Name="ITER.Navisworks.Tools"
+    Description="ITER Navisworks Tools"
+    AppVersion="1.0.0"
+    ProductCode="{7B5A8D6E-6F31-4B9C-9A4D-ITER2024TOOLS}"
+    UpgradeCode="{D6C4F1A2-3E8B-4F91-B7C2-ITERTOOLS2024}">
+
+    <Components>
+
+        <RuntimeRequirements
+            OS="Win64"
+            Platform="NAVMAN"
+            SeriesMin="2024"
+            SeriesMax="2024" />
+
+        <ComponentEntry
+            AppName="ITER.Navisworks.Tools"
+            ModuleName="./Contents/ITER.Navisworks.Tools.dll"
+            AppDescription="ITER Navisworks Tools"
+            AppType="ManagedPlugin" />
+
+    </Components>
+
+</ApplicationPackage>

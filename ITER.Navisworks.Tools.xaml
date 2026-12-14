@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RibbonControl
+ x:Uid="ITER_Navisworks_Tools"
+ xmlns="clr-namespace:Autodesk.Windows;assembly=AdWindows"
+ xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:adwi="clr-namespace:Autodesk.Internal.Windows;assembly=AdWindows"
+ xmlns:system="clr-namespace:System;assembly=mscorlib"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:local="clr-namespace:Autodesk.Navisworks.Gui.Roamer.AIRLook;assembly=navisworks.gui.roamer">
+
+ <RibbonTab
+ Id="ITER_Tools_Tab"
+ Title="ITER Tools"
+ KeyTip="I">
+
+ <RibbonPanel
+ x:Uid="ITER_Tools_Panel">
+
+ <RibbonPanelSource
+ x:Uid="ITER_Tools_PanelSource"
+ Title="ITER Tools">
+
+ <!-- COORDINATES (formerly TEST) -->
+ <local:NWRibbonButton
+ x:Uid="ITER_Test_Button"
+ Id="ITER_Test_Command"
+ Size="Large"
+ KeyTip="C"
+ ShowText="True"
+ Text="Coordinates"
+ Orientation="Vertical" />
+
+ <!-- CENTER MARKER -->
+ <local:NWRibbonButton
+ x:Uid="ITER_Center_Marker_Button"
+ Id="ITER_Toggle_Marker_Command"
+ Size="Large"
+ KeyTip="M"
+ ShowText="True"
+ Text="Center Marker"
+ Orientation="Vertical" />
+
+ <!-- OPEN IN ICP -->
+ <local:NWRibbonButton
+ x:Uid="ITER_Open_ICP_Button"
+ Id="ITER_Open_ICP_Command"
+ Size="Large"
+ KeyTip="P"
+ ShowText="True"
+ Text="Open in ICP"
+ Orientation="Vertical" />
+
+ </RibbonPanelSource>
+ </RibbonPanel>
+ </RibbonTab>
+</RibbonControl>
